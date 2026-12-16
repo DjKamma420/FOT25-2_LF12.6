@@ -46,7 +46,7 @@ Der Serienfaktor startet bei ×1 und steigt alle fünf richtigen Antworten um 0,
 
 - Mika Christians
 - Marcel Enns
-- DjKamma420
+- Lars Anton Roßbach
 - Andreas Pizelkin
 
 ## Arbeitspakete
